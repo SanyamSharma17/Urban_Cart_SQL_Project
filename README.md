@@ -69,7 +69,6 @@ Based on my analysis, I would recommend:
 - [SQL Queries](Urban_cart_Analysis_Project.sql)
 - [Project Presentation (PDF)](UrbanCart_SQL%20Project.pdf)
 
-The project uses a synthetic dataset, which is not included in this repository.
 ## What I Learned
 
 Through this project, I improved my understanding of SQL and learned how to connect multiple tables, calculate business KPIs, analyse trends and convert query results into meaningful business insights.
