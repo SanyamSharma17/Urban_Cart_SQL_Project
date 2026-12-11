@@ -68,6 +68,7 @@ Based on my analysis, I would recommend:
 
 - [SQL Queries](Urban_cart_Analysis_Project.sql)
 - [Project Presentation (PDF)](UrbanCart_SQL%20Project.pdf)
+
 The project uses a synthetic dataset, which is not included in this repository.
 ## What I Learned
 
